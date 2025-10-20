@@ -1,0 +1,204 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.chaild1 {
+    margin-top: 30px;
+    margin: 20px 100px;
+    width: 350px;
+    max-width: 350px;
+    min-width: 350px;
+    height: 400px;
+    max-height: 400px;
+    padding: 10px;
+    background: lightgray;
+}
+
+.photo1 {
+    width: 100%;
+    height: 220px;
+}
+
+.parent {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.photo1_card2 {
+    height: 300px;
+    width: 100%;
+}
+
+.natyri2.jpg {
+    width: 100%;
+    height: 250px;
+}
+
+.chaild2 {
+    padding: 10px;
+    background: lightgray;
+}
+
+.chaild4 {
+    padding: 10px;
+    background: lightgray;
+    height: 600px;
+    width: 350px;
+
+}
+
+.photo4 {
+    height: 400px;
+    width: 100%;
+}
+
+.chaild5 {
+    padding: 10px;
+    background: lightgray;
+    width: 550px;
+    height: 400px;
+}
+
+.photo5 {
+    width: 100%;
+    height: 60%;
+}
+
+.chaild10 {
+    width: 700px;
+    height: 700px;
+    padding: 10px;
+    background: lightgray;
+}
+
+.photo10 {
+    width: 100%;
+    height: 75%;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: 100vh;
+}
+
+
+.chat-container {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    height: 600px;
+}
+
+
+.message {
+    width: 100%;
+    max-width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.message .name {
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+
+.message .status {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+
+.text {
+    padding: 10px 15px;
+    border-radius: 10px;
+    max-width: 100%;
+    word-wrap: break-word;
+}
+
+
+
+
+
+
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+/* Обертка, которая включает горизонтальную прокрутку */
+.chat-wrapper {
+    /* добавляем горизонтальную прокрутку если не помещается */
+    width: 100%;
+    /* чтобы растянуться по ширине окна */
+}
+
+/* Контейнер для сообщений, размещенных по горизонтали */
+.chat-container {
+    display: flex;
+    /* располагаем сообщения по горизонтали */
+    gap: 20px;
+    /* промежутки между сообщениями */
+    padding: 10px 0;
+    min-width: 500px;
+    /* минимальная ширина, чтобы было интересно прокручивать */
+    height: 700px;
+
+}
+
+/* Общий стиль сообщений */
+.message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* центр по горизонтали для всего блока сообщения */
+    min-width: 300px;
+    /* минимальная ширина элемента */
+    max-width: 300px;
+    /* ограничение ширины для ровных досок */
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Имя и статус */
+.message .name {
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.message .status {
+    font-size: 0.8em;
+    margin-bottom: 8px;
+    color: #666;
+}
+
+/* Стиль текста */
+.text {
+    padding: 10px;
+    border-radius: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+}
